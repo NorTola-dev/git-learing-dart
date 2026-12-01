@@ -1,4 +1,5 @@
 void main(){
   print("Your name?");
   print("name : tola");
+  print("name : lyhout");
 }
