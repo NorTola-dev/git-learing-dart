@@ -5,4 +5,6 @@ void main() {
   print("name : Noch");
   print("name : Long");
   print("name : Tra");
+  print("name : Det");
+  
 }
